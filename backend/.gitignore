@@ -1,0 +1,32 @@
+# Node modules
+node_modules/
+
+# Environment variables (IMPORTANT)
+.env
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build folders
+dist/
+build/
+
+# Coverage
+coverage/
+
+# Vite / React
+.vite/
+
+# Optional: IDE files
+.vscode/
+.idea/
+
+# Package lock (optional - usually keep it)
+# package-lock.json
